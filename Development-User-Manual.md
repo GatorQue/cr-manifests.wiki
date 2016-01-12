@@ -73,7 +73,7 @@ Download the latest libGDX setup tool to the cosmicrover directory by doing the 
 Use the following answers (adjust as needed) for the libGDX project setup screen.
 * NAME: project-name
 * Package: com.cosmicrover.project-name
-* Game class: MyProjectName
+* Game class: ProjectNameGame
 * Destination: /home/rlindeman/cosmicrover/project-name
 * Android SDK: /home/rlindeman/Android/Sdk
 * Sub Projects: (check the following)
