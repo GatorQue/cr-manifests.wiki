@@ -96,3 +96,12 @@ Either after generating the initial Android Studio project or setting up the ini
    1. Navigate and select the "cosmicrover/project-name/build.gradle" file
    2. Click OK
    3. Wait for Building 'project-name' Gradle project info to complete
+3. Add Desktop configuration to Android Studio IDE
+   1. Select Run->Edit Configurations from the Menu
+   2. Click green plus sign and select Application
+   3. Fill in the following answers
+       1. Name: Desktop
+       2. Main class: com.cosmicrover.project-name.desktop.DesktopLauncher
+       3. Working directory: .../cosmicrover/project-name/android/assets
+       4. Use classpath of module: select desktop module
+   4. Click OK
