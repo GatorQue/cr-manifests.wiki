@@ -14,6 +14,8 @@ Follow the normal procedure for install Kubuntu 14.04 on your development PC and
     sudo cd /usr/lib/jvm
     sudo ln -s java-8-oracle default-java
 
+If CPU support for VM hardware acceleration is available, then follow the steps outlined here [https://help.ubuntu.com/community/KVM/Installation] to install KVM support. 
+
 Download the Android Studio IDE installer and extract it to your home directory (e.g. ~/android-studio) and then do the following to install the Android SDK.
 
 1. Add the following lines to your ~/.profile file to add the Android studio.sh script file to your path
