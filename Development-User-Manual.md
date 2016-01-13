@@ -105,3 +105,7 @@ Either after generating the initial Android Studio project or setting up the ini
        3. Working directory: .../cosmicrover/project-name/android/assets
        4. Use classpath of module: select desktop module
    4. Click OK
+4. Configure version control system
+   1. Select VCS->Enable Version Control Integration
+   2. Select Git from pull down
+   3. Click OK
